@@ -1,0 +1,121 @@
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho */
+header {
+    background-color: #004d40;
+    color: #fff;
+    padding: 3rem 0;
+    text-align: center;
+    border-bottom: 5px solid #00c853;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+/* Menu de Navegação (Botões) */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #00796b;
+    padding: 10px 0;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn {
+    color: #fff;
+    background-color: #004d40;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #00897b;
+    transform: translateY(-2px);
+}
+
+/* Seções */
+main {
+    margin: 20px auto;
+}
+
+section {
+    padding: 20px 0;
+}
+
+section h2 {
+    color: #00796b;
+    border-bottom: 2px solid #80cbc4;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Destaque para palavras-chave */
+p strong {
+    color: #e65100;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 20px;
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+}
